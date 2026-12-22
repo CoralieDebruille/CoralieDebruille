@@ -131,7 +131,49 @@
                 width: 160px;
             }
         }
-    </style>
+    .language-switch {
+    float: none;
+    text-align: right;
+}
+
+header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 180px;
+    column-gap: 30px;
+}
+
+header h1 {
+    margin-top: 0;
+}
+
+header > div {
+    grid-column: 1;
+}
+
+header .profile-photo {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    align-self: center;
+    float: none;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    header {
+        display: block;
+    }
+
+    header h1 {
+        text-align: center;
+    }
+
+    header .profile-photo {
+        display: block;
+        margin: 20px auto;
+        width: 160px;
+    }
+}
+</style>
 </head>
 
 <body>
