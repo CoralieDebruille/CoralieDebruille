@@ -175,6 +175,33 @@ header .profile-photo {
         width: 160px;
     }
 }
+
+        header .profile-photo {
+    width: 250px;
+    height: auto;
+    justify-self: start;
+    align-self: center;
+}
+
+@media (min-width: 920px) {
+    header {
+        grid-template-columns: minmax(0, 1fr) 250px;
+        margin-left: -35px;
+        margin-right: -35px;
+    }
+}
+
+@media (max-width: 919px) {
+    header {
+        display: block;
+    }
+
+    header .profile-photo {
+        display: block;
+        margin: 20px auto;
+        max-width: 100%;
+    }
+}
 </style>
 </head>
 
